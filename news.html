@@ -10,6 +10,21 @@
       <link href="css/bootstrap.min.css" rel="stylesheet">
       <link href="css/bootstrap-responsive.min.css" rel="stylesheet">
       <link href="css/theme.css" rel="stylesheet">
+      <style>
+         /* Preserve the original proportions of every news image. */
+         #media .post .img {
+            height: auto !important;
+            max-height: none !important;
+         }
+         #media .post .img img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto !important;
+            max-height: none !important;
+            object-fit: contain;
+         }
+      </style>
    </head>
    <body>
       <div class="container">
@@ -62,6 +77,11 @@
                      <br/>
                      <span class="date">January 2026</span>
                   </div>
+                  <div class="img">
+                     <a href="https://grad.temple.edu/academics/doctoral-programs" target="_blank" rel="noopener noreferrer">
+                     <img src="images/temple_university.png" alt="Temple University logo">
+                     </a>
+                  </div>
                   <div class="text">
                      <p>Daria has been accepted into a prestigious PhD programme at Temple University in Philadelphia, with a January 2026 start. A very well-deserved achievement, and, after a long battle, a victory on the bureaucratic front as well! Huge congratulations, Daria! We wish you all the best for your PhD.</p>
                   </div>
@@ -76,6 +96,11 @@
                      <h5><a href="https://academic.oup.com/mbe/article/42/2/msaf023/8002229" target="_blank" rel="noopener noreferrer">Our dual-guide CRISPR technology is published in Molecular Biology and Evolution!</a></h5>
                      <br/>
                      <span class="date">February 5, 2025</span>
+                  </div>
+                  <div class="img">
+                     <a href="https://academic.oup.com/mbe/article/42/2/msaf023/8002229" target="_blank" rel="noopener noreferrer">
+                     <img src="images/dual_guide_heatmap.png" alt="Heatmap from the dual-guide CRISPR publication">
+                     </a>
                   </div>
                   <div class="text">
                      <p>Our dual-guide technology combines CRISPR–Cas9-mediated gene knockout with DNA barcoding, allowing us to generate and study large numbers of single and double mutants in parallel. By measuring the size distributions of individual tumours or cell clones, we can quantify the effects of different combinations of mutations on growth, all within a relatively simple experimental framework. The scale of these experiments is limited primarily by the number of cells we can successfully infect and grow. In the published study, we tested all pairwise combinations of ten tumour suppressor genes in a mouse model of lung cancer. We are excited to explore the many new questions this technology makes accessible!</p>
